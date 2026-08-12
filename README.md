@@ -75,9 +75,7 @@ The game features a retro arcade-inspired interface with pixel-style visuals, br
 
 <img width="762" height="797" alt="retroGameHome" src="https://github.com/user-attachments/assets/dd2f0b7f-f250-4f35-949f-80439e014c91" />
 
-
-https://github.com/user-attachments/assets/509e70f3-4042-411a-bfff-bcc8e9d2cabb
-
+https://github.com/user-attachments/assets/fe9ba333-11e9-4f6e-a240-1d43df0b22fb
 
 
 Retro arcade-inspired interface featuring:
