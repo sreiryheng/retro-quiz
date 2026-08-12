@@ -25,7 +25,6 @@ The game features a retro arcade-inspired interface with pixel-style visuals, br
 * Final score screen
 * Restart the quiz
 * Retro 8-bit gaming interface
-* Responsive design for desktop and mobile
 
 ## 🛠️ Technologies Used
 
